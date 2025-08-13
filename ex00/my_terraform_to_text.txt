@@ -1,0 +1,31 @@
+# Welcome to Quest Terraform Build Complex
+
+## Task
+Use Terraform config to create in the `us-east-1` region an *AWS EC2 instance* in a new VPC with a security group that authorize HTTP and SSH traffic
+
+
+## Steps
+To do this we following these steps:
+
+    1. Create a new *VPC* with `cidr_block = "10.0.0.0/16"`
+
+    2. Create an *internet gateway* for the VPC to permit public access througth the internet
+
+    3. Configure a *route table* to define network traffic rules in the VPC
+
+    4. Create a new *subnet* in the VPC in the `us-east-1a` region with `cidr_block = "10.0.1.0/24"`
+
+    5. Create a *security group* to authorize *HTTP* and *SSH* traffic in our EC2 instance
+
+    6. Finaly create the *AWS EC2* instance in the subnet and using the security group
+
+
+## Apply the config
+To apply the Terraform config execute these commands:
+
+     ```terraform init
+
+        terraform plan
+        
+        terraform apply
+    ```
