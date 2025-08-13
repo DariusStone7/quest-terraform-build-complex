@@ -25,6 +25,8 @@ To apply the Terraform config execute these commands:
 
      ```terraform init
 
+        terraform validate
+
         terraform plan
         
         terraform apply

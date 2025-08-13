@@ -2,19 +2,15 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
+Write a markdown documentation for Terraform config file
 
 ## Description
-TODO - How have you solved the problem?
+Read and apply the config and see the result, then document each block of config
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
 
 ## Usage
-TODO - How does it work?
-```
-./my_project argument1 argument2
-```
+
 
 ### The Core Team
 
